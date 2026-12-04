@@ -12,7 +12,7 @@ set -x
 cd $PBS_O_WORKDIR
 
 export model=evs
-export HOMEevs=/lfs/h2/emc/vpppg/noscrub/$USER/EVS_dev_qi/EVS
+export HOMEevs=/lfs/h2/emc/vpppg/noscrub/$USER/EVS_ecmwf_aifs/EVS
 
 export SENDCOM=YES
 export SENDMAIL=NO
@@ -40,10 +40,10 @@ export RUN=atmos
 export DATAROOT=/lfs/h2/emc/stmp/$USER/evs_test/$envir/tmp
 export TMPDIR=$DATAROOT
 export COMIN=/lfs/h2/emc/vpppg/noscrub/$USER/$NET/$evs_ver_2d
-export COMOUT=/lfs/h2/emc/vpppg/noscrub/$USER/EVS_dev_qi/$NET/$evs_ver_2d/$STEP/$COMPONENT/$RUN
+export COMOUT=/lfs/h2/emc/vpppg/noscrub/$USER/EVS_ecmwf_aifs/$NET/$evs_ver_2d/$STEP/$COMPONENT/$RUN
 
 export MODELNAME="aifs"
-export OBSNAME="ccpa_accum24hr prepbufr_gdas prepbufr_nam"
+export OBSNAME="ccpa_accum24hr prepbufr_gdas prepbufr_rrfs"
 
 # CALL executable job script here
 $HOMEevs/jobs/JEVS_PREP_GLOBAL_DET
