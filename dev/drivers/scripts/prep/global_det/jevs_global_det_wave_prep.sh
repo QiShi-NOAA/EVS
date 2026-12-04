@@ -40,7 +40,7 @@ export RUN=wave
 
 export DATAROOT=/lfs/h2/emc/stmp/$USER/evs_test/$envir/tmp
 export TMPDIR=$DATAROOT
-#export INITDATE=$(date -d "3 days ago" +%Y%m%d)
+#export INITDATE=$(date -d "2 days ago" +%Y%m%d)
 export COMIN=/lfs/h2/emc/vpppg/noscrub/$USER/$NET/$evs_ver_2d
 export COMOUT=/lfs/h2/emc/vpppg/noscrub/$USER/EVS_stand_alone/EVS_gfsv17/$NET/$evs_ver_2d/$STEP/$COMPONENT/$RUN
 
